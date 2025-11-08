@@ -31,4 +31,5 @@
     <string name="sign_out">Выход</string>
     <string name="refresh_posts">Обновить</string>
     <string name="loading_posts">Загрузка...</string>
+    <string name="retry">повторить попытку</string>
 </resources>
