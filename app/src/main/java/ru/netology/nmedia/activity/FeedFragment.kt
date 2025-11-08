@@ -74,8 +74,8 @@ class FeedFragment : Fragment() {
         val footerAdapter = PostsLoadStateAdapter { adapter.retry() }
 
         val concatAdapter = adapter.withLoadStateHeaderAndFooter(
-            header = headerAdapter,
-            footer = footerAdapter
+            header = headerAdapter, // для PREPEND
+            footer = footerAdapter   // для APPEND
         )
 
         binding.list.adapter = concatAdapter
